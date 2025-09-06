@@ -1,177 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Agency</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Your Dreams – Travel Agency</title>
+    <link rel="stylesheet" href="style.css" />
     <script src="https://kit.fontawesome.com/2daa17315b.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <!-- Header Section -->
-    <div class="header">
-        <nav>
-            <img src="images/logo5.png" class="logo" alt="Logo">
+    <!-- Top Nav -->
+    <header class="site-header">
+        <nav class="nav">
+            <a href="#" class="brand">
+               
+                <span>Explore Your Dreams</span>
+            </a>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+            <label for="nav-toggle" class="hamburger" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </label>
+
             <ul class="nav-links">
                 <li><a href="#" class="active">Popular Places</a></li>
                 <li><a href="#">Travel Outside</a></li>
                 <li><a href="#">Online Packages</a></li>
             </ul>
-            <a href="#" class="Register-btn">Register Now</a>
+            <a href="#" class="btn btn-primary nav-cta">Register Now</a>
         </nav>
-    </div>
+    </header>
 
-   <!-- Search Container -->
-<div class="container">
-    <div class="search-box">
-        <h1>Heyy! Find Your Perfect Stay :)</h1>
-        <div class="search-bar">
-            <form>
-                <div class="location-input">
-                    <label>Location</label>
-                    <input type="text" placeholder="Where are you going?">
+    <!-- Hero with overlaid Search -->
+    <section class="hero">
+        <div class="hero__content">
+            <div class="search-box">
+    <img src="images/Travel Explore the World (Banner (Landscape)).png" alt="Background" class="search-bg">
+    
+            <h1 class="hero__title">Heyy! Find Your Perfect Stay :)</h1>
+
+            <form class="search-card" action="#">
+                <div class="field">
+                    <label for="loc">Location</label>
+                    <input id="loc" type="text" placeholder="Where are you going?" required>
                 </div>
-                <div>
-                    <label>Check In</label>
-                    <input type="text" placeholder="Add Date">
+                <div class="field">
+                    <label for="cin">Check In</label>
+                    <input id="cin" type="date" required>
                 </div>
-                <div>
-                    <label>Check Out</label>
-                    <input type="text" placeholder="Add Date">
+                <div class="field">
+                    <label for="cout">Check Out</label>
+                    <input id="cout" type="date" required>
                 </div>
-                <div>
-                    <label>Guest</label>
-                    <input type="text" placeholder="Add Guest">
+                <div class="field">
+                    <label for="guest">Guests</label>
+                    <input id="guest" type="number" min="1" value="2" placeholder="Add Guests">
                 </div>
-                <button type="submit">
-                    <img src="images/search.png" alt="Search">
+                <button class="search-btn" type="submit" aria-label="Search">
+                    <img src="images/search.png" alt="" />
                 </button>
             </form>
         </div>
-    </div>
-</div>
+    </section>
 
+    <!-- Exclusives -->
+    <section class="container">
+        <h2 class="section-title">Exclusives</h2>
+        <div class="card-grid">
+            <article class="card">
+                <img src="images/image-1.png" alt="London" class="card__img">
+                <div class="card__body">
+                    <h3>London</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
 
-    <!-- Exclusives Section -->
-    <div class="container">
-        <h2 class="sub-title">Exclusives</h2>
-        <div class="exclusives">
-            <div>
-                <img src="images/image-1.png" alt="London">
-                <span><h3>London</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-9.png" alt="San Francisco">
-                <span><h3>San Francisco</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-5.png" alt="Amsterdam">
-                <span><h3>Amsterdam</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-3.png" alt="Bali">
-                <span><h3>Bali</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-10.png" alt="Shanghai">
-                <span><h3>Shanghai</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/Simple Photocentric Traveling Destination Review YouTube Thumbnail (1).png" alt="Maldives">
-                <span><h3>Maldives</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/goa.png" alt="Goa">
-                <span><h3>Goa</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-6.png" alt="Netherlands">
-                <span><h3>Netherlands</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-7.png" alt="New York">
-                <span><h3>New York</h3><p>Starts at @ $250</p></span>
-            </div>
-            <div>
-                <img src="images/image-8.png" alt="Chicago">
-                <span><h3>Chicago</h3><p>Starts at @ $250</p></span>
-            </div>
+            <article class="card">
+                <img src="images/image-9.png" alt="San Francisco" class="card__img">
+                <div class="card__body">
+                    <h3>San Francisco</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-5.png" alt="Amsterdam" class="card__img">
+                <div class="card__body">
+                    <h3>Amsterdam</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-3.png" alt="Bali" class="card__img">
+                <div class="card__body">
+                    <h3>Bali</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-10.png" alt="Shanghai" class="card__img">
+                <div class="card__body">
+                    <h3>Shanghai</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <!-- Ensured uniform size for Maldives & Goa via CSS -->
+            <article class="card">
+                <img src="images/Simple Photocentric Traveling Destination Review YouTube Thumbnail (1).png"
+                    alt="Maldives" class="card__img">
+                <div class="card__body">
+                    <h3>Maldives</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/goa.png" alt="Goa" class="card__img">
+                <div class="card__body">
+                    <h3>Goa</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-6.png" alt="Netherlands" class="card__img">
+                <div class="card__body">
+                    <h3>Netherlands</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-7.png" alt="New York" class="card__img">
+                <div class="card__body">
+                    <h3>New York</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="images/image-8.png" alt="Chicago" class="card__img">
+                <div class="card__body">
+                    <h3>Chicago</h3>
+                    <p>Starts at @ $250</p>
+                </div>
+            </article>
         </div>
-    </div>
+    </section>
 
     <!-- Trending Places -->
-    <div class="container">
-        <h2 class="sub-title">Trending Places</h2>
-        <div class="trending">
-            <div>
+    <section class="container">
+        <h2 class="section-title">Trending Places</h2>
+        <div class="trend-grid">
+            <figure class="trend">
                 <img src="images/dubai.png" alt="Dubai">
-                <h3>Dubai</h3>
-            </div>
-            <div>
+                <figcaption>Dubai</figcaption>
+            </figure>
+            <figure class="trend">
                 <img src="images/paris.png" alt="Paris">
-                <h3>Paris</h3>
-            </div>
-            <div>
+                <figcaption>Paris</figcaption>
+            </figure>
+            <figure class="trend">
                 <img src="images/new-york.png" alt="New York">
-                <h3>New York</h3>
-            </div>
-            <div>
+                <figcaption>New York</figcaption>
+            </figure>
+            <figure class="trend">
                 <img src="images/kas.jpg" alt="Kashmir">
-                <h3>Kashmir</h3>
-            </div>
+                <figcaption>Kashmir</figcaption>
+            </figure>
         </div>
-    </div>
+    </section>
 
-    <!-- CTA Section -->
-    <div class="cta">
-        <h3>Sharing <br> Is Earning Now</h3>
-        <p>Great Opportunity To Make Money By <br> Sharing Your Extra Space Which You'll Fulfilled By Exploring New Places.</p>
-        <a href="#" class="cta-btn">Know More</a>
-    </div>
+    <!-- CTA -->
+    <section class="cta">
+        <div class="cta__content container">
+            <h3>Sharing <br> Is Earning Now</h3>
+            <p>Great opportunity to make money by sharing your extra space, while you explore new places.</p>
+            <a href="#" class="btn btn-white">Know More</a>
+        </div>
+    </section>
 
     <!-- Traveller Stories -->
-    <div class="container">
-        <h2 class="sub-title">Travellers Stories</h2>
-        <div class="Stories">
-            <div>
+    <section class="container">
+        <h2 class="section-title">Travellers Stories</h2>
+        <div class="stories-grid">
+            <article class="story">
                 <img src="images/Instagram story Mornig at beach.png" alt="Beach">
                 <p>I'm Getting Some<br>Beach Therapy</p>
-            </div>
-            <div>
+            </article>
+            <article class="story">
                 <img src="images/Purple Modern Travel Photo Mountain Instagram Story.png" alt="Mountain">
                 <p>Peace</p>
-            </div>
-            <div>
+            </article>
+            <article class="story">
                 <img src="images/Travel (Instagram Story) (2).png" alt="Wander">
                 <p>Wander Often<br>Wonder Always</p>
-            </div>
-            <div>
+            </article>
+            <article class="story">
                 <img src="images/Beige Beach Photocentric Personal Travel Instagram Story.png" alt="Vacation">
                 <p>I Need A Six Months<br>Of Vacations<br>Twice A Year</p>
-            </div>
+            </article>
         </div>
-        <a href="#" class="start-btn">Check Here</a>
-    </div>
+        <div class="center">
+            <a href="#" class="btn btn-primary">Check Here</a>
+        </div>
+    </section>
 
     <!-- About -->
-    <div class="About-msg">
-        <h2>Explore Your Dreams</h2>
-        <p>In 2018, the inbound tour division EXPLORE YOUR DREAMS arrived with the mission of accomplishing people’s and our dreams to become true and well hoping it will becoming the explosure of our cutie people’s who loves travelling in their comfort country or dream country.
-        We can explore you this world just have faith in us.
-        We starting this agency by watching our never-ending love about talking about the adventurous, romantic beaches, mountains, comfort peace with nature.
-        This our story :) Hope you will also make memories by exploring the new places.</p>
-    </div>
+    <section class="about">
+        <div class="container">
+            <h2>Explore Your Dreams</h2>
+            <p>
+                In 2018, the inbound tour division EXPLORE YOUR DREAMS arrived with the mission of accomplishing
+                people’s dreams.
+                We help you explore the world—beaches, mountains, and peaceful nature—with comfort and care.
+                This is our story :) Hope you’ll also make memories by exploring new places with us.
+            </p>
+        </div>
+    </section>
 
     <!-- Footer -->
-    <div class="footer">
-        <a href="https://facebook.com/"><i class="fa-brands fa-facebook-f" style="color: #000b6c;"></i></a>
-        <a href="https://instagram.com/"><i class="fa-brands fa-instagram" style="color: #000b6c;"></i></a>
-        <a href="https://twitter.com/"><i class="fa-brands fa-twitter" style="color: #000b6c;"></i></a>
-        <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin" style="color: #000b6c;"></i></a>
-        <hr>
-        <p>Copyright &copy; 2018, Easy Tutorials.</p>
-    </div>
+    <footer class="footer">
+        <div class="container footer__row">
+            <div class="socials">
+                <a href="https://facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://twitter.com/"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://linkedin.com/"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p class="copy">© 2018 Explore Your Dreams. All rights reserved.</p>
+        </div>
+    </footer>
 
 </body>
+
 </html>
